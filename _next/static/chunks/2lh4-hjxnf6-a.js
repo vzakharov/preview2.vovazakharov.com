@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,538837,e=>{"use strict";e.i(759664);let t=(0,e.i(489105).f)();addEventListener("message",({data:e})=>{for(let s of t(e))postMessage(s)}),e.s([])}]);

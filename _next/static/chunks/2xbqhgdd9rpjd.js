@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,455353,e=>{"use strict";let s=(0,e.i(790915).f)();globalThis.addEventListener("message",({data:e})=>{globalThis.postMessage(s(e),{transfer:[e.onto.pixels.buffer]})}),e.s([])}]);

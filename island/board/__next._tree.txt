@@ -1,0 +1,13 @@
+:HL["/_next/static/media/07065048dab96fe9-s.p.3vaei0d9gku9d.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/191d227036512e10-s.p.0hs6q6udzld4a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/4d759cc6bdbb85a5-s.p.3vazg7altfw31.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/53897e768d329f66-s.p.3t6q91iet4nsy.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/598176322f0e7612-s.p.1d6sb5kuiz5lw.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/8cccf984c8510bbf-s.p.2li_3lqay9qjq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/c8e66d87fd42908b-s.p.2705ug_9bxc-8.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/1qlq2cjyv8_n_.css","style"]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":"board","h":96,"c":"$Q4"}]]
+2:[["children",{"s":{"n":"board","t":"d","k":"island","s":["case-studies","cube","cv","island","legal","mushrooms","music","papers","tsim-demo"]},"h":65632,"c":"$Q3"}]]
+1:[["children",{"s":"(game)","h":131184,"c":"$Q2"}]]
+0:{"b":"CRHUvSdenR66rVEVYarmC","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
